@@ -1,0 +1,89 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 5 0 R >>
+endobj
+5 0 obj
+<< /Length 642 >>
+stream
+BT /F1 11 Tf 14 TL 60 760 Td
+(Química general, tema 4: ácidos y bases) Tj T*
+() Tj T*
+(Según Bronsted y Lowry, un ácido cede protones y una base los acepta. Al ceder el) Tj T*
+(protón, el ácido se convierte en su base conjugada. Un ácido fuerte se disocia por) Tj T*
+(completo en agua, y uno débil solo en parte.) Tj T*
+() Tj T*
+(El pH es el logaritmo negativo de la concentración de protones. Cada unidad de pH supone) Tj T*
+(un cambio de diez veces en la concentración. A 25 grados, el agua pura tiene pH 7.) Tj T*
+() Tj T*
+(El agua es anfótera: puede actuar como ácido o como base según la sustancia con la que) Tj T*
+(reaccione.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 7 0 R >>
+endobj
+7 0 obj
+<< /Length 614 >>
+stream
+BT /F1 11 Tf 14 TL 60 760 Td
+(Soluciones amortiguadoras) Tj T*
+() Tj T*
+(Una solución amortiguadora resiste los cambios de pH. Se prepara con un ácido débil y su) Tj T*
+(base conjugada en cantidades parecidas. Funciona mejor cuando el pH deseado está a menos) Tj T*
+(de una unidad del pKa.) Tj T*
+() Tj T*
+(La ecuación de Henderson y Hasselbalch relaciona el pH con el pKa y con el cociente) Tj T*
+(entre la base y el ácido. Si las dos concentraciones son iguales, el pH coincide con el) Tj T*
+(pKa.) Tj T*
+() Tj T*
+(La sangre se mantiene cerca de 7,4 gracias al sistema de bicarbonato y ácido carbónico.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 9 0 R >>
+endobj
+9 0 obj
+<< /Length 591 >>
+stream
+BT /F1 11 Tf 14 TL 60 760 Td
+(Titulación en el laboratorio) Tj T*
+() Tj T*
+(Titulamos 25 mL de vinagre diluido con hidróxido de sodio 0,1 M. El viraje se produjo) Tj T*
+(con 21,6 mL, así que la concentración de ácido acético en la muestra es 0,0864 M.) Tj T*
+() Tj T*
+(El indicador fue fenolftaleína, que pasa de incoloro a rosado entre pH 8,2 y 10. No) Tj T*
+(sirve el naranja de metilo, porque vira en medio ácido, antes del punto de equivalencia) Tj T*
+(de un ácido débil con una base fuerte.) Tj T*
+() Tj T*
+(El informe se entrega en parejas y no puede pasar de cuatro páginas.) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000350 00000 n 
+0000001043 00000 n 
+0000001169 00000 n 
+0000001834 00000 n 
+0000001960 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+2602
+%%EOF

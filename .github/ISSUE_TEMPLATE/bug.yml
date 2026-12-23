@@ -1,0 +1,14 @@
+name: Bug
+description: Something does not work as the README says
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Leave out keys, tokens and the text of your notes. For security problems, use "Report a vulnerability" instead.
+  - type: textarea
+    id: steps
+    attributes: { label: "What you did, what you expected and what happened" }
+    validations: { required: true }
+  - type: input
+    id: setup
+    attributes: { label: Setup, placeholder: "Docker or local, SQLite or PostgreSQL, Gemini or Ollama, commit" }
+    validations: { required: true }

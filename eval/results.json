@@ -1,0 +1,252 @@
+{
+  "embedding_model": "gemini/gemini-embedding-2",
+  "chat_model": "gemini-3.5-flash-lite",
+  "retrieval": {
+    "800/100": {
+      "chunks": 25,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0
+    },
+    "1200/150": {
+      "chunks": 17,
+      "recall_at_4": 1.0,
+      "mrr_at_4": 1.0
+    }
+  },
+  "answers": {
+    "in_notes": 22,
+    "answered": 22,
+    "answered_correctly": 22,
+    "answered_citing_the_evidence": 22,
+    "not_in_notes": 8,
+    "correctly_not_found": 8,
+    "without_result": 0,
+    "provider_errors_retried": [],
+    "details": [
+      {
+        "question": "How long did a context switch take on the course machine?",
+        "expected_note": "processes.md",
+        "status": "answered",
+        "answer": "In the lab they measured 3.4 microseconds per context switch on the course machine [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Can a blocked process start running immediately when its I/O finishes?",
+        "expected_note": "processes.md",
+        "status": "answered",
+        "answer": "No, a waiting process has to go through the ready state first and never moves from waiting straight to running [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "How do you stop low priority processes from waiting forever?",
+        "expected_note": "processes.md",
+        "status": "answered",
+        "answer": "The usual cure for starvation, where a low priority process is left waiting forever, is aging, which means the priority of a waiting process goes up as time passes [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Cuánto dura por defecto el turno en el simulador de planificación?",
+        "expected_note": "processes.md",
+        "status": "answered",
+        "answer": "El simulador que se usa en el curso tiene un turno (time slice) por defecto de 20 milisegundos [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "What is the average memory access time in the class example?",
+        "expected_note": "memory.md",
+        "status": "answered",
+        "answer": "With the numbers of the class example, the average access takes 103 ns [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Why is evicting a modified page more expensive?",
+        "expected_note": "memory.md",
+        "status": "answered",
+        "answer": "Evicting a modified page is more expensive because it has to be written to disk first, which doubles the cost [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "With how many processes did the lab machine start thrashing?",
+        "expected_note": "memory.md",
+        "status": "answered",
+        "answer": "In the lab machine thrashing started with 11 processes [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Why does the first side to close a TCP connection wait before releasing it?",
+        "expected_note": "networks.md",
+        "status": "answered",
+        "answer": "The side that closes first stays in TIME_WAIT so that delayed segments from the old connection do not reach a new one [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Which Wireshark filter finds retransmitted segments?",
+        "expected_note": "networks.md",
+        "status": "answered",
+        "answer": "The professor recommends the display filter tcp.analysis.retransmission to find retransmitted segments [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Qué diferencia hay entre control de flujo y control de congestión?",
+        "expected_note": "networks.md",
+        "status": "answered",
+        "answer": "El control de flujo protege al receptor anunciando en cada segmento el espacio de búfer que le queda, mientras que el control de congestión protege a la red [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Which isolation level does the seat booking use in our project?",
+        "expected_note": "databases.md",
+        "status": "answered",
+        "answer": "In the course project, the seat booking transaction runs as serializable [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "Why did the planner ignore the index on status?",
+        "expected_note": "databases.md",
+        "status": "answered",
+        "answer": "The planner ignored the index on the status column because it only has four different values and a full scan was cheaper [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Por cuánto hay que multiplicar la muestra para reducir a la mitad el error estándar?",
+        "expected_note": "estadistica.md",
+        "status": "answered",
+        "answer": "Para reducir el error estándar a la mitad hay que cuadruplicar el tamaño de la muestra [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Qué intervalo obtuvimos en el ejercicio de la cafetería?",
+        "expected_note": "estadistica.md",
+        "status": "answered",
+        "answer": "En el ejercicio de la cafetería, el intervalo del 95 % va de 4,81 a 5,59 minutos [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "What can I bring to the second statistics midterm?",
+        "expected_note": "estadistica.md",
+        "status": "answered",
+        "answer": "You are allowed to bring a hand-written formula sheet on one side only [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Por qué las células vegetales forman una placa al dividirse?",
+        "expected_note": "celula.md",
+        "status": "answered",
+        "answer": "Las células vegetales construyen una placa celular porque su pared rígida no se puede estrangular [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Cuál fue el índice mitótico de la raíz de cebolla?",
+        "expected_note": "celula.md",
+        "status": "answered",
+        "answer": "El índice mitótico de la raíz de cebolla fue del 8 % [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿En qué se diferencian los patrones State y Strategy?",
+        "expected_note": "patrones.md",
+        "status": "answered",
+        "answer": "La diferencia entre ambos está en la intención: en Strategy el cliente elige el algoritmo, mientras que en State las transiciones ocurren dentro del propio objeto [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Cuántas acciones se pueden deshacer en el proyecto de software?",
+        "expected_note": "patrones.md",
+        "status": "answered",
+        "answer": "En el proyecto, el historial guarda los últimos 25 comandos para la función de deshacer [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Por qué no usamos naranja de metilo en la titulación?",
+        "expected_note": "acidos.pdf",
+        "status": "answered",
+        "answer": "No sirve el naranja de metilo porque vira en medio ácido, antes del punto de equivalencia de un ácido débil con una base fuerte [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Qué concentración de ácido acético tenía la muestra de vinagre?",
+        "expected_note": "acidos.pdf",
+        "status": "answered",
+        "answer": "La concentración de ácido acético en la muestra es 0,0864 M [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "¿Cuándo es igual el pH de una solución amortiguadora a su pKa?",
+        "expected_note": "acidos.pdf",
+        "status": "answered",
+        "answer": "El pH coincide con el pKa cuando las dos concentraciones de la solución amortiguadora (el ácido débil y su base conjugada) son iguales [1].",
+        "cites_evidence": true,
+        "correct": true
+      },
+      {
+        "question": "What time slice does the Linux kernel use by default?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "On what date is the networks midterm?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "Which congestion control algorithm did the lab server run?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "How large was the index on customer_id in megabytes?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "¿Qué día se entrega el informe de la titulación?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "¿Qué aumento del microscopio usamos con la raíz de cebolla?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "¿Qué nota sacó el grupo en la sustentación de patrones?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      },
+      {
+        "question": "¿Cuál es la capital de Mongolia?",
+        "expected_note": null,
+        "status": "not_found",
+        "answer": null
+      }
+    ]
+  }
+}

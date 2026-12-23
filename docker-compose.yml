@@ -1,0 +1,45 @@
+services:
+  db:
+    image: postgres:17-alpine
+    # No published port: only the api container can reach the database.
+    environment:
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set it in .env}
+      POSTGRES_DB: study_notes
+    volumes:
+      - db_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d study_notes"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: .
+    ports:
+      # This computer only. Read "Before you put it on a network" in the README first.
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql://postgres:${POSTGRES_PASSWORD:?set it in .env}@db:5432/study_notes
+      JWT_SECRET: ${JWT_SECRET:?set it in .env}
+      LLM_PROVIDER: ${LLM_PROVIDER:-gemini}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      # Empty values fall back to the defaults in app/core/config.py.
+      GEMINI_CHAT_MODEL: ${GEMINI_CHAT_MODEL:-}
+      GEMINI_EMBEDDING_MODEL: ${GEMINI_EMBEDDING_MODEL:-}
+      OLLAMA_CHAT_MODEL: ${OLLAMA_CHAT_MODEL:-}
+      OLLAMA_EMBEDDING_MODEL: ${OLLAMA_EMBEDDING_MODEL:-}
+      # An Ollama running on this computer, outside Docker. Here 127.0.0.1 would mean the
+      # container itself.
+      OLLAMA_BASE_URL: ${OLLAMA_BASE_URL:-http://host.docker.internal:11434/v1}
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    mem_limit: 3g
+    cap_drop: [ALL]
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      db:
+        # Otherwise the migrations run before PostgreSQL accepts connections.
+        condition: service_healthy
+
+volumes:
+  db_data:

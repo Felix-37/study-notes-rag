@@ -1,0 +1,22 @@
+# Secrets and personal data
+.env
+.env.*
+!.env.example
+*.db
+*.db-journal
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+
+# Local tools
+.claude/
+CLAUDE.local.md
+graphify-out/
+.graphifyignore
+borrador/
